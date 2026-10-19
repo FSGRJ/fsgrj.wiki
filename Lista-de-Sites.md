@@ -1,18 +1,19 @@
-_**Sites**_
-
-**OSIRIS**: https://osirisai.live/
-
-Apuração Eleições 2026
-
-**TSE**: https://resultados.tse.jus.br/oficial/app/index.html#/eleicao/6257/uf/br/cargo/1/vis/nominal/resultados
-
-**UrnaAberta**: https://urnaaberta.com.br/
-
-**SeuImposto**: https://seuimposto.com/
+### 🔗 _**Sites**_
+| Site | URL|
+|:---:|:---:|
+| **OSIRIS**|https://osirisai.live/| 
 
 
-**Corretor de Texto IA**
+### 🔗 _**Apuração Eleições 2026**_
+| Site | URL|
+|:---:|:---:|
+|TSE|https://resultados.tse.jus.br/oficial/app/index.html#/eleicao/6257/uf/br/cargo/1/vis/nominal/resultados|
+|UrnaAberta|https://urnaaberta.com.br/|
+|SeuImposto|https://seuimposto.com/|
 
-https://www.deepl.com/pt-BR/write
+### 🔗 _**Corretor de Texto IA**_
+| Site | URL|
+|:---:|:---:|
+|Corretor Texto|https://www.deepl.com/pt-BR/write|
+|Corretor Texto|https://quillbot.com/pt/corretor-ortografico|
 
-https://quillbot.com/pt/corretor-ortografico
