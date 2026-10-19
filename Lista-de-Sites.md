@@ -9,3 +9,10 @@ Apuração Eleições 2026
 **UrnaAberta**: https://urnaaberta.com.br/
 
 **SeuImposto**: https://seuimposto.com/
+
+
+**Corretor de Texto IA**
+
+https://www.deepl.com/pt-BR/write
+
+https://quillbot.com/pt/corretor-ortografico
