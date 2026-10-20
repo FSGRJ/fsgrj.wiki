@@ -1,7 +1,8 @@
 ### 🔗 _**FreeLLMAPI 7.4B free tokens per month na IA**_
 | Site | URL|
 |:---:|:---:|
-| FreeLLMAPI|https://freellmapi.co/?utm_source=github&utm_medium=readme&utm_campaign=repository&utm_content=readme_top| 
+|Github|https://github.com/tashfeenahmed/freellmapi|
+| FreeLLMAPI|https://freellmapi.co/?utm_source=github&utm_medium=readme&utm_campaign=repository&utm_content=readme_top|
 
 ### 🔗 _**Sites
 | Site | URL|
