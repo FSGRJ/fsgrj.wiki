@@ -17,3 +17,14 @@
 |Corretor Texto|https://www.deepl.com/pt-BR/write|
 |Corretor Texto|https://quillbot.com/pt/corretor-ortografico|
 
+### 🔗 _**Sites IA**_
+| Site | URL|
+|:---:|:---:|
+|drael.sh|https://drael.sh/pt-pt|
+|xxx|xxx|
+
+### 🔗 _**Compre e venda ativos digitais**_
+| Site | URL|
+|:---:|:---:|
+|basefy|https://basefy.io/|
+|xxx|xxx|
