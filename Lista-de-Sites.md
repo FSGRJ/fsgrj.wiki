@@ -17,14 +17,39 @@
 |Corretor Texto|https://www.deepl.com/pt-BR/write|
 |Corretor Texto|https://quillbot.com/pt/corretor-ortografico|
 
+
 ### 🔗 _**Sites IA**_
 | Site | URL|
 |:---:|:---:|
 |drael.sh|https://drael.sh/pt-pt|
-|xxx|xxx|
+|Runable|https://runable.com/|
+|Zapia|https://zapia.com/?lang=pt|
+|Apob|https://app.apob.ai/|
+
 
 ### 🔗 _**Compre e venda ativos digitais**_
 | Site | URL|
 |:---:|:---:|
 |basefy|https://basefy.io/|
+|xxx|xxx|
+
+
+### 🔗 _**Livros, Artigos, Revistas, Banda desenhada**_
+| Site | URL|
+|:---:|:---:|
+|Welib|https://pt.welib.org/|
+|xxx|xxx|
+
+
+### 🔗 _**GTA 5 Sem Placa de Video**_
+| Site | URL|
+|:---:|:---:|
+|GTA 5|https://gta.deloskiyt.pl/|
+|xxx|xxx|
+
+
+### 🔗 _**PSIE - Portal de Serviços do Inmetro nos Estados**_
+| Site | URL|
+|:---:|:---:|
+|PSIE|https://servicos.rbmlq.gov.br/Default.aspx|
 |xxx|xxx|
