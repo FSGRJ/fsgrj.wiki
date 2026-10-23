@@ -1,5 +1,6 @@
+---------------------------------------------
 **Comandos para o ChatGPT**
-
+---------------------------------------------
 O chatGPT muda o seu rosto nas fotos?
 1. Junto com seu pedido de edição, escreva: "**_/identitylock_**" .Assim você indica que ele priorize a conservação do rosto e das sua características faciais.
 
@@ -18,3 +19,20 @@ Transforme esta foto em uma arte esportiva cinematográfica no estilo Speed Fram
 
 3. PROMPT: **_/doubleexposure_**
 Transforme esta foto em uma arte esportiva cinematográfica no estilo Double Exposure, criando uma composição impactante com dupla exposição. Misture o retrato principal da pessoa com elementos visuais como estádio, torcida, luzes, fumaça, textura e outras versão da própria pessoa em pose diferente, criando um efeito artístico e dramático de sobreposição. Preserve o rosto original da pessoa, mantendo os traços faciais reconhecíveis sem distorcer, trocar ou descaracterizar a identidade. Mantenha o estilo realista, alta definição e acabamento premium de pôster publicitário.
+
+
+
+
+
+
+
+
+
+
+---------------------------------------------
+**Comandos para o Claude Code**
+---------------------------------------------
+Digitar: claude --advisor opus --subagents haiku
+
+Define um hierarquia para  os modelos
+
