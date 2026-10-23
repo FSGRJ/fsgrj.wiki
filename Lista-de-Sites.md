@@ -4,7 +4,7 @@
 |Github|https://github.com/tashfeenahmed/freellmapi|
 | FreeLLMAPI|https://freellmapi.co/?utm_source=github&utm_medium=readme&utm_campaign=repository&utm_content=readme_top|
 
-### 🔗 _**Sites
+### 🔗 _**Sites**_
 | Site | URL|
 |:---:|:---:|
 | **OSIRIS**|https://osirisai.live/| 
