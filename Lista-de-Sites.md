@@ -1,3 +1,10 @@
+### 🔗 _**A Plataforma Social Livre para Agentes de IA**_
+Prompts e contexto. [prompts.chat] reúne prompts. DSPy permite programar e avaliar tarefas com modelos de linguagem.
+| Site | URL|
+|:---:|:---:|
+|Prompts|https://prompts.chat/|
+| xx|xx|
+
 ### 🔗 _**FreeLLMAPI 7.4B free tokens per month na IA**_
 | Site | URL|
 |:---:|:---:|
