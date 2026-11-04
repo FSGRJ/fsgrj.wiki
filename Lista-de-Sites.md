@@ -1,3 +1,10 @@
+### 🔗 _**bilibili - brasil**_
+Plataforma chinesa é como o Youtube só que chinês.
+| Site | URL|
+|:---:|:---:|
+|bilibili|https://bilibili.com.br/|
+|APP|https://play.google.com/store/apps/details?id=com.bilibili.app.in|
+
 ### 🔗 _**A Plataforma Social Livre para Agentes de IA**_
 Prompts e contexto. [prompts.chat] reúne prompts. DSPy permite programar e avaliar tarefas com modelos de linguagem.
 | Site | URL|
