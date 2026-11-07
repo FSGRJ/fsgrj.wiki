@@ -10,6 +10,12 @@ Plataformas da SPASSU.
 |Form SPASSU|https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?origin=rcms&rpsession=abe1fce9-0236-4077-9c5a-159f7bfedfe2&rpring=Business|
 |Formulário Férias|https://forms.cloud.microsoft/pages/responsepage.aspx?id=buyD8wFni0yW7m3N4CmlORsksQ_nd8xFkWU_7C_b1ydUNjJERkhPVVkyUlVWSU4xUjgxNlo3TFQ3Ny4u&route=shorturl|
 
+### 🔗 _**Sites da Clicksign de assinatura de documentos!**_
+| Site | URL|
+|:---:|:---:|
+|clicksign|https://app.clicksign.com/signer/dashboard?page=1&tab=signed|
+
+
 ----
 
 ### 🔗 _**Acesso as agências da Caixa - Ajustes**_
@@ -27,11 +33,17 @@ Para os gestores pedimos que os pedidos sejam enviados até no máximo as 15h.
 Os profissionais que estão sem gerencia direta, por favor ainda nos enviar diretamente. Somente nesses casos.
  
 Nome Completo:
+
 CPF:
+
 Matrícula:
+
 REQ.:   (Ligar no 0800 721 2222 e solicitar o número).
+
 Código da Agência:   https://www.caixa.gov.br/atendimento/Paginas/encontre-a-caixa.aspx
+
 Endereço da Agência:
+
 Data:   (Somente para o próximo dia útil.)
 
 
