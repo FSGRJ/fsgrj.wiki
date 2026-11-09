@@ -1,3 +1,10 @@
+### 🔗 _**Consulta Pré-Pago**_
+Verificar se seu CPF esta cadastrado em Chips que não é seu.
+| Site | URL|
+|:---:|:---:|
+|cadastropre|https://cadastropre.com.br/|
+
+
 ### 🔗 _**bilibili - brasil**_
 Plataforma chinesa é como o Youtube só que chinês.
 | Site | URL|
