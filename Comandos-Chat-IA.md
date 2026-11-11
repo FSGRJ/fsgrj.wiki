@@ -1,6 +1,12 @@
 ---------------------------------------------
 **Comandos para o ChatGPT**
 ---------------------------------------------
+
+| Site | URL|
+|:---:|:---:|
+|<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/508859c5-0e89-48e9-9a6b-0a29d2f9e39b" />|https://chatgpt.com/|
+
+
 O chatGPT muda o seu rosto nas fotos?
 1. Junto com seu pedido de edição, escreva: "**_/identitylock_**" .Assim você indica que ele priorize a conservação do rosto e das sua características faciais.
 
@@ -44,7 +50,7 @@ Define um hierarquia para  os modelos
 
 | Site | URL|
 |:---:|:---:|
-|Gemini|https://gemini.google.com/|
+|<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/16af1cca-279e-4146-abee-e76d688a24cf" />|https://gemini.google.com/|
 
 Efeitos com fotos.
 1. Anexe uma foto, escreva: "**_/satelite-zoom_**" .Assim vai criar um vídeo começando lá da orbita da Terra dando Zoom até a sua foto.
