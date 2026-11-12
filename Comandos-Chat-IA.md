@@ -57,3 +57,16 @@ Efeitos com fotos.
 2. Anexe uma foto, escreva: "**_/photoshoot-ad_**" .Assim vai criar um vídeo com cara de propaganda na sua foto.
 3. Anexe uma foto de uma caixa fechada, escreva: "**_/unboxing**" .Assim vai criar um vídeo tirando o seu produto de uma forma profissional da caixada sua foto.
 4. Anexe uma foto da sua maraca, escreva: "**_/logo-reveal**" .Assim vai criar uma animação com a sua marca.
+
+
+
+---------------------------------------------
+**Comandos para o Picsart**
+---------------------------------------------
+
+| Site | URL|
+|:---:|:---:|
+|<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/315b1fe5-1064-4825-8aa8-d973771d3102" />|https://picsart.com/|
+
+
+Crie qualquer tipo de conteúdo para todos os canais
