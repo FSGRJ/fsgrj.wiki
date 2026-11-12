@@ -1,4 +1,4 @@
-### 🔗 _**Sites da SPASSU!**_
+### _**Sites da SPASSU!**_
 Plataformas da SPASSU.
 | Site | URL|
 |:---:|:---:|
@@ -10,7 +10,7 @@ Plataformas da SPASSU.
 |Form SPASSU|https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?origin=rcms&rpsession=abe1fce9-0236-4077-9c5a-159f7bfedfe2&rpring=Business|
 |Formulário Férias|https://forms.cloud.microsoft/pages/responsepage.aspx?id=buyD8wFni0yW7m3N4CmlORsksQ_nd8xFkWU_7C_b1ydUNjJERkhPVVkyUlVWSU4xUjgxNlo3TFQ3Ny4u&route=shorturl|
 
-### 🔗 _**Sites da Clicksign de assinatura de documentos!**_
+### _**Sites da Clicksign de assinatura de documentos!**_
 | Site | URL|
 |:---:|:---:|
 |clicksign|https://app.clicksign.com/signer/dashboard?page=1&tab=signed|
@@ -18,7 +18,7 @@ Plataformas da SPASSU.
 
 ----
 
-### 🔗 _**Acesso as agências da Caixa - Ajustes**_
+### _**Acesso as agências da Caixa - Ajustes**_
 
 Comunicado do _**Claudemir Soares de Almeida**_
 
