@@ -19,7 +19,7 @@ Prompts e contexto. [prompts.chat] reúne prompts. DSPy permite programar e aval
 |<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/0c735f08-1ef0-4942-9444-5b6633950529" />|https://prompts.chat/|
 | xx|xx|
 
-### 🔗 _**FreeLLMAPI 7.4B free tokens per month na IA**_
+### _**FreeLLMAPI 7.4B free tokens per month na IA**_
 | Site | URL|
 |:---:|:---:|
 |<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/40078e0b-2ced-49e9-853b-68d3d5ac8bc0" />|https://github.com/tashfeenahmed/freellmapi|
