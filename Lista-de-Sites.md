@@ -9,7 +9,7 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | Plataforma | Nome | Descrição | Acesso |
 | :---: | :--- | :--- | :---: |
 | <img width="28" height="28" alt="Prompts Chat" src="https://github.com/user-attachments/assets/0c735f08-1ef0-4942-9444-5b6633950529" /> | **Prompts.chat** | Comunidade livre para compartilhar prompts, contexto e tarefas com agentes de IA. | [Acessar](https://prompts.chat/) |
-| <img width="32" height="32" alt="GitHub FreeLLMAPI" src="https://github.com" /> | **FreeLLMAPI (Repositório)** | Código-fonte e documentação do projeto de APIs gratuitas de LLM. | [GitHub](https://github.com/tashfeenahmed/freellmapi) |
+| <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/b46a320b-68c1-4924-9869-26aa899eb9cd" /> | **FreeLLMAPI (Repositório)** | Código-fonte e documentação do projeto de APIs gratuitas de LLM. | [GitHub](https://github.com/tashfeenahmed/freellmapi) |
 | <img width="28" height="28" alt="FreeLLMAPI Site" src="https://github.com/user-attachments/assets/16d4a425-7161-4097-b25b-9a055a8cd5fe" /> | **FreeLLMAPI (Plataforma)** | Acesso a bilhões de tokens mensais gratuitos para modelos de IA. | [Acessar](https://freellmapi.co/) |
 | <img width="28" height="28" alt="Osiris AI" src="https://github.com/user-attachments/assets/f8c3f5f3-092a-497a-9367-b9c90ab27d26" /> | **Osiris AI** | Plataforma e ferramentas baseadas em Inteligência Artificial. | [Acessar](https://osirisai.live/) |
 | <img width="28" height="28" alt="Drael AI" src="https://github.com/user-attachments/assets/76da11a2-342e-43e2-903e-58e1f804b078" /> | **Drael** | Assistente e soluções de Inteligência Artificial em português. | [Acessar](https://drael.sh/pt-pt) |
