@@ -67,6 +67,19 @@ claude --advisor opus --subagents haiku
 
 Plataforma completa com recursos de IA para criação de imagens, vídeos, remoção de fundo e templates para redes sociais.
 
+
+---
+
+## 💬 Luiza
+🔗 **Acesso:** [luzia.com](https://www.luzia.com/pt-br)
+
+### 🎯 Comandos
+Adicione estes comandos junto ao seu pedido de edição para controlar o resultado da imagem sem perder suas características:
+
+| Comando | Função |
+| :--- | :--- |
+| `Em construção` | Em construção. |
+
 ---
 
 [⬅️ Voltar para o Início](Home)
