@@ -50,5 +50,26 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | <img width="32" height="32" alt="GTA Web" src="https://github.com/user-attachments/assets/c0ba38e0-8ca7-4bdf-9b0a-74216250f835" /> | **GTA 5 via Navegador** | Versão web leve para rodar sem necessidade de placa de vídeo dedicada. | [Acessar](https://gta.deloskiyt.pl/) |
 
 ---
+## 🎬 Filmes
+
+| Plataforma | Nome | Descrição | Acesso |
+| :---: | :--- | :--- | :---: |
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/e5c17ec7-ddb4-4ac0-9e16-e60669c099f6" /> | **Filmes** | Plataforma de Filmes. | [Filmes](https://bingr.one/home)| 
+| <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/7a46e90b-902f-417c-9ec2-aacf6a90fc83" />| **Downloads** | Downloads | [manga](https://scnlog.me)| 
+
+---
+## 🎬 Quadrinhos Manga
+
+| Plataforma | Nome | Descrição | Acesso |
+| :---: | :--- | :--- | :---: |
+| <img width="28" height="26" alt="image" src="https://github.com/user-attachments/assets/78952516-c46a-4322-943c-098bcfc0c9a1" />| **Quadrinhos Manga** | Manga. | [manga](https://readnovelfull.com)| 
+
+---
+## ✍️ Descubra projetos incríveis de código aberto e suas alternativas.
+
+| Plataforma | Nome | Descrição | Acesso |
+| :---: | :--- | :--- | :---: |
+| <img width="28" height="26" alt="image" src="https://github.com/user-attachments/assets/5c484fa6-9b69-4b79-8a4d-67c8b92ec718" />| **Linguagens de Programação** | Programação | [Programação](https://libhunt.com)| 
+
 
 [⬅️ Voltar para o Início](Home)
