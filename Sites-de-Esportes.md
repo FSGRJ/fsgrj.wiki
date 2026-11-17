@@ -46,6 +46,9 @@ Curadoria de entidades oficiais, portais de notícias esportivas, bases de dados
 | <img width="120" height="28" alt="AiScore" src="https://github.com/user-attachments/assets/6c023aff-1933-4914-8b7a-1345c4fcbfc8" /> | **AiScore** | Dados ao vivo, histórico de confrontos diretos e estatísticas avançadas. | [Acessar](https://www.aiscore.com/) |
 | <img width="28" height="28" alt="Superscore" src="https://github.com/user-attachments/assets/a79ca1d0-8da5-4291-a39d-ac09ee2a89bd" /> | **Superscore** | Monitoramento de jogos ao vivo e tabelas de campeonatos. | [Acessar](https://superscore.live/pt-BR/) |
 | <img width="28" height="28" alt="Uniscore" src="https://github.com/user-attachments/assets/9d3c2426-7c20-4932-9da9-a2943602327e" /> | **Uniscore** | Resultados esportivos instantâneos e dados de partidas. | [Acessar](https://uniscore.com/pt-BR) |
+| <img width="120" height="28" alt="image" src="https://github.com/user-attachments/assets/23a40e41-6650-4285-af9c-53db2eac8e32" /> | **PPV** | Ao vivo. | [Acessar](https://ppv.st/) |
+
+
 
 ---
 
