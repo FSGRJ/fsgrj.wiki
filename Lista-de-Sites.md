@@ -54,7 +54,8 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 
 | Plataforma | Nome | Descrição | Acesso |
 | :---: | :--- | :--- | :---: |
-| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/e5c17ec7-ddb4-4ac0-9e16-e60669c099f6" /> | **Filmes** | Plataforma de Filmes. | [Filmes](https://bingr.one/home)| 
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/e5c17ec7-ddb4-4ac0-9e16-e60669c099f6" /> | **Filmes** | Plataforma de Filmes. | [Bingr.one](https://bingr.one/home)| 
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/90c19086-b0c9-4e70-a22a-90f8bf9c899f" /> | **Filmes** | Plataforma de Filmes. | [Cinejoy.pk](https://cinejoy.pk)| 
 | <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/7a46e90b-902f-417c-9ec2-aacf6a90fc83" />| **Downloads** | Downloads | [manga](https://scnlog.me)| 
 
 ---
