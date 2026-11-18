@@ -107,7 +107,7 @@ Adicione estes comandos junto ao seu pedido de edição para controlar o resulta
 
 ---
 
-## 💬 Manus
+## 💬 Claude
 🔗 **Acesso:** [claude.ai](https://claude.ai/login)
 
 ### 🎯 Comandos
@@ -115,7 +115,7 @@ Adicione estes comandos junto ao seu pedido de edição para controlar o resulta
 
 | Comando | Função |
 | :--- | :--- |
-| `Em construção` | Em construção. |
+| `claude-code-skills` | [claude_code_skills](https://github.com/topics/claude-code-skills). |
 
 ---
 [⬅️ Voltar para o Início](Home)
