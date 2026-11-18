@@ -116,6 +116,8 @@ Adicione estes comandos junto ao seu pedido de edição para controlar o resulta
 | Comando | Função |
 | :--- | :--- |
 | `claude-code-skills` | [claude_code_skills](https://github.com/topics/claude-code-skills). |
+| `claude-skills-hub` | [claude-skills-hub](https://github.com/topics/claude-skills-hub). |
+| `melhores-skills-claude-code-2026-guia-completo` | [melhores-skills-claude-code-2026-guia-completo](https://www.zently.com.br/blog/melhores-skills-claude-code-2026-guia-completo). |
 
 ---
 [⬅️ Voltar para o Início](Home)
