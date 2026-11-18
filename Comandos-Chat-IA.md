@@ -82,4 +82,40 @@ Adicione estes comandos junto ao seu pedido de edição para controlar o resulta
 
 ---
 
+## 💬 Qwen
+🔗 **Acesso:** [qwen.ai](https://qwen.ai/home)
+🔗 **Acesso:** [chat.qwen.ai](https://chat.qwen.ai/)
+
+### 🎯 Comandos
+Adicione estes comandos junto ao seu pedido de edição para controlar o resultado da imagem sem perder suas características:
+
+| Comando | Função |
+| :--- | :--- |
+| `Em construção` | Em construção. |
+
+---
+
+## 💬 Manus
+🔗 **Acesso:** [manus.im](https://manus.im/)
+
+### 🎯 Comandos
+Adicione estes comandos junto ao seu pedido de edição para controlar o resultado da imagem sem perder suas características:
+
+| Comando | Função |
+| :--- | :--- |
+| `Em construção` | Em construção. |
+
+---
+
+## 💬 Manus
+🔗 **Acesso:** [claude.ai](https://claude.ai/login)
+
+### 🎯 Comandos
+Adicione estes comandos junto ao seu pedido de edição para controlar o resultado da imagem sem perder suas características:
+
+| Comando | Função |
+| :--- | :--- |
+| `Em construção` | Em construção. |
+
+---
 [⬅️ Voltar para o Início](Home)
