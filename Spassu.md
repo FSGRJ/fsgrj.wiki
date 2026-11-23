@@ -48,7 +48,9 @@ Código da Agência:
 Endereço da Agência: 
 Data: (Somente para o próximo dia útil)
 ```
-
+| Plataforma | Finalidade | Acesso |
+| :--- | :--- | :---: |
+| **Formulário de acesso à agência** | Solicitação de acesso à agência. | [Acessar](https://forms.cloud.microsoft/pages/responsepage.aspx?id=buyD8wFni0yW7m3N4CmlORsksQ_nd8xFkWU_7C_b1ydUNUlXRktVQkhUTUFZUzlZUjlWUVA5MzZEMC4u&route=shorturl) |
 ---
 
 [⬅️ Voltar para o Início](Home)
