@@ -75,5 +75,13 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | :---: | :--- | :--- | :---: |
 | <img width="28" height="26" alt="image" src="https://github.com/user-attachments/assets/5c484fa6-9b69-4b79-8a4d-67c8b92ec718" />| **Linguagens de Programação** | Programação | [Programação](https://libhunt.com)| 
 
+---
+## ✍️ Manual da CLI do GitHub.
+
+| Plataforma | Nome | Descrição | Acesso |
+| :---: | :--- | :--- | :---: |
+| <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/0d336c5b-a4a2-407b-ba12-c0e76228340c" />| **Manual da CLI do GitHub** | Github| [Github](https://cli.github.com/manual/gh_release_create)| 
+| <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/0d336c5b-a4a2-407b-ba12-c0e76228340c" />| **Release** | Github| [Releases · desktop/desktop](https://github.com/desktop/desktop/releases)| 
+| <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/0d336c5b-a4a2-407b-ba12-c0e76228340c" />| **Documentos do GitHub** | Github| [DOCs](https://docs.github.com/pt)| 
 
 [⬅️ Voltar para o Início](Home)
