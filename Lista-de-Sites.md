@@ -58,6 +58,7 @@ Curadoria de plataformas online, ferramentas de InteligÃªncia Artificial, serviÃ
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/90c19086-b0c9-4e70-a22a-90f8bf9c899f" /> | **Filmes** | Plataforma de Filmes. | [Cinejoy.pk](https://cinejoy.pk)| 
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/13291045-488c-46db-8164-3fae7c459262" /> | **Filmes** | Plataforma de Filmes. | [hypetv](https://hypetv.mihawkdev.com/)| 
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/2ca94dc2-070b-4cba-9026-4f0d94b88ca4" />| **Filmes** | Plataforma de Filmes | [watched.cx](https://watched.cx/home)|
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/4f307c8e-5c2d-40a4-9c62-a058c801e684" />| **Filmes** | Plataforma de Filmes | [7movies.ws](https://7movies.ws/)|
 | <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/7a46e90b-902f-417c-9ec2-aacf6a90fc83" />| **Downloads** | Downloads | [manga](https://scnlog.me)| 
  
 
