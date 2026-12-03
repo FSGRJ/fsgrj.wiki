@@ -87,4 +87,12 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/da6285cb-ec75-4622-9e49-9905baa762a8" />| **Documentos do GitHub** | Github| [DOCs](https://docs.github.com/pt)| 
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/da6285cb-ec75-4622-9e49-9905baa762a8" />| **Documentação do GitHub Pages** | Github| [DOCs](https://docs.github.com/pt/pages)| 
 
+---
+## ✍️ Perguntas e Reposta com stackoverflow.
+
+| Plataforma | Nome | Descrição | Acesso |
+| :---: | :--- | :--- | :---: |
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/8a24cd96-ad6e-4f8a-8c3a-59af9bc17db6" />| **Manual stackoverflow** | stackoverflow| [Github](https://stackoverflow.com/)| 
+
+
 [⬅️ Voltar para o Início](Home)
