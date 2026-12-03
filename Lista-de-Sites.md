@@ -85,5 +85,7 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/0d336c5b-a4a2-407b-ba12-c0e76228340c" />| **Manual da CLI do GitHub** | Github| [Github](https://cli.github.com/manual/gh_release_create)| 
 | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/0d336c5b-a4a2-407b-ba12-c0e76228340c" />| **Release** | Github| [Releases · desktop/desktop](https://github.com/desktop/desktop/releases)| 
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/da6285cb-ec75-4622-9e49-9905baa762a8" />| **Documentos do GitHub** | Github| [DOCs](https://docs.github.com/pt)| 
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/da6285cb-ec75-4622-9e49-9905baa762a8" />| **Documentação do GitHub Pages
+** | Github| [DOCs](https://docs.github.com/pt/pages)| 
 
 [⬅️ Voltar para o Início](Home)
