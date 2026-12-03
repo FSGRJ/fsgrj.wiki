@@ -92,7 +92,7 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 
 | Plataforma | Nome | Descrição | Acesso |
 | :---: | :--- | :--- | :---: |
-| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/8a24cd96-ad6e-4f8a-8c3a-59af9bc17db6" />| **Manual stackoverflow** | stackoverflow| [Github](https://stackoverflow.com/)| 
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/8a24cd96-ad6e-4f8a-8c3a-59af9bc17db6" />| **Manual stackoverflow** | stackoverflow| [stackoverflow](https://stackoverflow.com/)| 
 
 
 [⬅️ Voltar para o Início](Home)
