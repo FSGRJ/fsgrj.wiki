@@ -37,6 +37,11 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | <img width="90" height="28" alt="Resultados TSE" src="https://github.com/user-attachments/assets/78fb598e-40a4-4798-9b81-7ffd435cdc2a" /> | **TSE — Resultados** | Portal oficial de apuração das Eleições 2026. | [Acessar](https://resultados.tse.jus.br/oficial/app/index.html#/eleicao/6257/uf/br/cargo/1/vis/nominal/resultados) |
 | <img width="28" height="28" alt="Urna Aberta" src="https://github.com/user-attachments/assets/46b684c5-dc0a-4319-b91a-e373c7ee9c4b" /> | **Urna Aberta** | Plataforma independente de acompanhamento e dados eleitorais. | [Acessar](https://urnaaberta.com.br/) |
 | — | **Seu Imposto** | Consulta e transparência sobre tributação e impostos. | [Acessar](https://seuimposto.com/) |
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/20966645-d72d-49cc-b68a-73713f8b2b76" /> | **eCAC** | Receita Federal. | [Acessar](https://cav.receita.fazenda.gov.br/autenticacao/login) |
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/7c0d1a68-c3df-4529-8667-370889245e48" /> | **GOV** | Serviços e Informações do Brasil. | [Acessar](https://www.gov.br/pt-br) |
+
+
+
 
 ---
 
