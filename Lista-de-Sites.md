@@ -30,17 +30,17 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 
 ## 🏛️ Serviços Públicos, Consultas e Cidadania
 
-| Plataforma | Nome | Descrição | Acesso |
-| :---: | :--- | :--- | :---: |
-| <img width="120" height="26" alt="Cadastro Pré" src="https://github.com/user-attachments/assets/484a94b0-6af7-4c42-abc4-3c313e0b9103" /> | **Consulta Pré-Pago** | Verifique se o seu CPF está cadastrado em chips pré-pagos desconhecidos. | [Acessar](https://cadastropre.com.br/) |
-| <img width="120" height="52" alt="PSIE Inmetro" src="https://github.com/user-attachments/assets/8963aaf6-0205-41d1-86de-f3efc8634348" /> | **PSIE — Inmetro** | Portal de Serviços do Inmetro nos Estados. | [Acessar](https://servicos.rbmlq.gov.br/Default.aspx) |
-| <img width="90" height="28" alt="Resultados TSE" src="https://github.com/user-attachments/assets/78fb598e-40a4-4798-9b81-7ffd435cdc2a" /> | **TSE — Resultados** | Portal oficial de apuração das Eleições 2026. | [Acessar](https://resultados.tse.jus.br/oficial/app/index.html#/eleicao/6257/uf/br/cargo/1/vis/nominal/resultados) |
-| <img width="28" height="28" alt="Urna Aberta" src="https://github.com/user-attachments/assets/46b684c5-dc0a-4319-b91a-e373c7ee9c4b" /> | **Urna Aberta** | Plataforma independente de acompanhamento e dados eleitorais. | [Acessar](https://urnaaberta.com.br/) |
-| — | **Seu Imposto** | Consulta e transparência sobre tributação e impostos. | [Acessar](https://seuimposto.com/) |
-| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/20966645-d72d-49cc-b68a-73713f8b2b76" /> | **eCAC** | Receita Federal. | [Acessar](https://cav.receita.fazenda.gov.br/autenticacao/login) |
-| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/7c0d1a68-c3df-4529-8667-370889245e48" /> | **GOV** | Serviços e Informações do Brasil. | [Acessar](https://www.gov.br/pt-br) |
-|<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/1b0b30bf-15de-4440-a775-c8404728b770" />| **Meu BC** | Banco Central do Brasil. | [Acessar](https://www.bcb.gov.br/meubc) |
-
+| Plataforma | Nome | Descrição | Acesso | APP Android | APP IOS |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| <img width="120" height="26" alt="Cadastro Pré" src="https://github.com/user-attachments/assets/484a94b0-6af7-4c42-abc4-3c313e0b9103" /> | **Consulta Pré-Pago** | Verifique se o seu CPF está cadastrado em chips pré-pagos desconhecidos. | [Acessar](https://cadastropre.com.br/) |||
+| <img width="120" height="52" alt="PSIE Inmetro" src="https://github.com/user-attachments/assets/8963aaf6-0205-41d1-86de-f3efc8634348" /> | **PSIE — Inmetro** | Portal de Serviços do Inmetro nos Estados. | [Acessar](https://servicos.rbmlq.gov.br/Default.aspx) |||
+| <img width="90" height="28" alt="Resultados TSE" src="https://github.com/user-attachments/assets/78fb598e-40a4-4798-9b81-7ffd435cdc2a" /> | **TSE — Resultados** | Portal oficial de apuração das Eleições 2026. | [Acessar](https://resultados.tse.jus.br/oficial/app/index.html#/eleicao/6257/uf/br/cargo/1/vis/nominal/resultados) |||
+| <img width="28" height="28" alt="Urna Aberta" src="https://github.com/user-attachments/assets/46b684c5-dc0a-4319-b91a-e373c7ee9c4b" /> | **Urna Aberta** | Plataforma independente de acompanhamento e dados eleitorais. | [Acessar](https://urnaaberta.com.br/) |||
+| — | **Seu Imposto** | Consulta e transparência sobre tributação e impostos. | [Acessar](https://seuimposto.com/) |||
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/20966645-d72d-49cc-b68a-73713f8b2b76" /> | **eCAC** | Receita Federal. | [Acessar](https://cav.receita.fazenda.gov.br/autenticacao/login) |||
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/7c0d1a68-c3df-4529-8667-370889245e48" /> | **GOV** | Serviços e Informações do Brasil. | [Acessar](https://www.gov.br/pt-br) |[GOV](https://play.google.com/store/apps/details?id=br.gov.meugovbr&pcampaignid=web_share)|[GOV](https://apps.apple.com/br/app/gov-br/id1506827551)|
+|<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/1b0b30bf-15de-4440-a775-c8404728b770" />| **Meu BC** | Banco Central do Brasil. | [Acessar](https://www.bcb.gov.br/meubc) |||
+|<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/70630134-e629-4048-8ebe-b4439054d120" />| **Meu SUS** | Meu SUS Digital. | [Acessar](https://meususdigital.saude.gov.br/login) |[Meu SUS Digital](https://play.google.com/store/apps/details?id=br.gov.datasus.cnsdigital&pcampaignid=web_share)|[Meu SUS Digital](https://apps.apple.com/br/app/meu-sus-digital/id1045754608)|
 
 
 ---
