@@ -39,7 +39,7 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | — | **Seu Imposto** | Consulta e transparência sobre tributação e impostos. | [Acessar](https://seuimposto.com/) |
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/20966645-d72d-49cc-b68a-73713f8b2b76" /> | **eCAC** | Receita Federal. | [Acessar](https://cav.receita.fazenda.gov.br/autenticacao/login) |
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/7c0d1a68-c3df-4529-8667-370889245e48" /> | **GOV** | Serviços e Informações do Brasil. | [Acessar](https://www.gov.br/pt-br) |
-
+|<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/1b0b30bf-15de-4440-a775-c8404728b770" />| **Meu BC** | Banco Central do Brasil. | [Acessar](https://www.bcb.gov.br/meubc) |
 
 
 
