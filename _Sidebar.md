@@ -4,4 +4,4 @@
 * [🌐 Lista de Sites](https://github.com/FSGRJ/fsgrj/wiki/Lista-de-Sites)
 * [⚽ Sites de Esportes](https://github.com/FSGRJ/fsgrj/wiki/Sites-de-Esportes)
 * [💼 Spassu](https://github.com/FSGRJ/fsgrj/wiki/Spassu)
-* [💼 Comparar Celular](https://github.com/FSGRJ/fsgrj/wiki/Comparar-Celular)
+* [💼 Escola das Crianças](https://github.com/FSGRJ/fsgrj/wiki/Escola-das-Crian%C3%A7as)
