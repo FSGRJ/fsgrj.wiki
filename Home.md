@@ -14,7 +14,7 @@ Explore as seções disponíveis abaixo para acessar os materiais organizados po
 | **🌐 Lista de Sites** | Curadoria de plataformas, ferramentas online e links úteis para o dia a dia. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Lista-de-Sites) |
 | **⚽ Sites de Esportes** | Portais de notícias, estatísticas e transmissões esportivas recomendadas. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Sites-de-Esportes) |
 | **💼 Spassu** | Documentações, anotações e materiais de referência relacionados à Spassu. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Spassu) |
-
+| **💼 Escola das Crianças** | Gestão Escola Online. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Escola-das-Crian%C3%A7as) |
 ---
 
 ## 🎯 Objetivo deste Espaço
