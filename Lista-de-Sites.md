@@ -85,6 +85,21 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | :---: | :--- | :--- | :---: |
 | <img width="28" height="26" alt="image" src="https://github.com/user-attachments/assets/5c484fa6-9b69-4b79-8a4d-67c8b92ec718" />| **Linguagens de Programação** | Programação | [Programação](https://libhunt.com)| 
 
+
+---
+## ✍️ Uma nova forma de aprender. O LeetCode é a melhor plataforma para ajudar você a aprimorar suas habilidades, expandir seu conhecimento e se preparar para entrevistas técnicas.
+
+| Plataforma | Nome | Descrição | Acesso |
+| :---: | :--- | :--- | :---: |
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/664219e7-3cd0-4364-a1c1-495bb3d12105" />| **Linguagens de Programação** | leetcode | [leetcode](https://leetcode.com/)| 
+
+---
+## ✍️ Coleção de ferramentas online práticas para desenvolvedores, com ótima experiência do usuário. IT Tools é uma coleção gratuita e de código aberto de ferramentas online práticas para desenvolvedores e pessoas em geral.
+
+| Plataforma | Nome | Descrição | Acesso |
+| :---: | :--- | :--- | :---: |
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/a217e29f-7afb-429d-864b-c8fa28d1db7d" />| **Ferramentas de TI** | it-tools| [it-tools](https://it-tools.tech/| 
+
 ---
 ## ✍️ Manual da CLI do GitHub.
 
