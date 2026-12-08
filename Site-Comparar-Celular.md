@@ -1,4 +1,4 @@
-# ⚽ Sites e Portais de Esportes
+# Compras de Celulares e Comparações
 
 Curadoria de entidades oficiais, portais de notícias, comparações de aparelhos de celular e muito mais.
 
