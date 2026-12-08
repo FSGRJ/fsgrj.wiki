@@ -41,6 +41,9 @@ Curadoria de plataformas online, ferramentas de Inteligência Artificial, servi�
 | <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/7c0d1a68-c3df-4529-8667-370889245e48" /> | **GOV** | Serviços e Informações do Brasil. | [Acessar](https://www.gov.br/pt-br) |[GOV](https://play.google.com/store/apps/details?id=br.gov.meugovbr&pcampaignid=web_share)|[GOV](https://apps.apple.com/br/app/gov-br/id1506827551)|
 |<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/1b0b30bf-15de-4440-a775-c8404728b770" />| **Meu BC** | Banco Central do Brasil. | [Acessar](https://www.bcb.gov.br/meubc) |||
 |<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/70630134-e629-4048-8ebe-b4439054d120" />| **Meu SUS** | Meu SUS Digital. | [Acessar](https://meususdigital.saude.gov.br/login) |[Meu SUS Digital](https://play.google.com/store/apps/details?id=br.gov.datasus.cnsdigital&pcampaignid=web_share)|[Meu SUS Digital](https://apps.apple.com/br/app/meu-sus-digital/id1045754608)|
+|<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/18d649b0-8bc4-414c-8960-370f515b4279" />| **EV.G** | Escola Virtual. | [Acessar](https://www.escolavirtual.gov.br/) |||
+|<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/8b7e5ddf-3bb6-4e11-8873-80e45b9b74aa" />| **Escola do Trabalhador 4.0** | Escola do Trabalhador 4.0. | [Acessar](https://escolatrabalhador4.sharepoint.com/sites/portalservicos/inicio.aspx) |||
+
 
 
 ---
